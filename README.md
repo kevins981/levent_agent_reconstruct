@@ -1,14 +1,14 @@
 # Reconstructing Anthropic's Math Research Multi-agent System
 
-An open-source reconstruction of the multi-agent harness behind *"More than two thirds of the zeta zeros are simple and on the critical line"* ([Alpöge & Furman, arXiv:2608.13637](https://arxiv.org/pdf/2608.13637)), whose result was later used to prove the Riemann Hypothesis.
+A reconstruction of the multi-agent harness behind *"More than two thirds of the zeta zeros are simple and on the critical line"* ([Alpöge & Furman, arXiv:2608.13637](https://arxiv.org/pdf/2608.13637)), whose result was later used to prove the Riemann Hypothesis.
 
-Collected from public sources.
+Architecture collected from public sources.
 
 ## Using It
 
-1. Open your coding agent
+1. Open your coding agent in this folder (e.g. `agy`, `claude`, `codex`)
 2. Pick a strong model (as the coordinator)
-3. Type `go` to setup the research objective
+3. Type `go` and setup the objective with your agent 
 
 ## Design
 
