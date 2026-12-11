@@ -10,18 +10,6 @@ Architecture collected from public sources.
 2. Pick a strong model (as the coordinator)
 3. Type `go` and setup the objective with your agent (or pick a starter from `problems/`, e.g. `go — use problems/millennium/p-vs-np.md`)
 
-## Human Prompt Ideas (aka. hype up your agents)
-
-Actual prompts typed by the human operator (Jarred Sumner) during the 54-hour campaign:
-
-- `"take a big leap of faith in your capabilities"` — ([Paper](https://arxiv.org/pdf/2608.13637), Appendix B.1, p. 17)
-- `"you need to believe in yourself"` — ([Paper](https://arxiv.org/pdf/2608.13637), Appendix B.1, p. 17)
-- `"explore new frontiers"` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 4, p. 8)
-- `"what are the steps it would take"` → `"Let's do all rungs now."` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Fig. 1, p. 7; Sec. 5, p. 9)
-- `"let's come up with more ideas and directions"` — ([E2 Transcript](https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf), C1, p. 4)
-- `"Push it to (more ambitious result)."` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 8, p. 11)
-- `"Keep going"` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 8, p. 11)
-
 ## Design
 
 ![Research Campaign Agent System](assets/architecture.png)
@@ -192,7 +180,19 @@ Actual prompts typed by the human operator (Jarred Sumner) during the 54-hour ca
   >
   > — [Paper](https://arxiv.org/pdf/2608.13637) (Appendix B.6, p. 19)
 
-### Repository Layout
+## Human Prompt Ideas (aka. hype up your agents)
+
+Actual prompts typed by the human operator (Jarred Sumner) during the 54-hour campaign:
+
+- `"take a big leap of faith in your capabilities"` — ([Paper](https://arxiv.org/pdf/2608.13637), Appendix B.1, p. 17)
+- `"you need to believe in yourself"` — ([Paper](https://arxiv.org/pdf/2608.13637), Appendix B.1, p. 17)
+- `"explore new frontiers"` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 4, p. 8)
+- `"what are the steps it would take"` → `"Let's do all rungs now."` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Fig. 1, p. 7; Sec. 5, p. 9)
+- `"let's come up with more ideas and directions"` — ([E2 Transcript](https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf), C1, p. 4)
+- `"Push it to (more ambitious result)."` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 8, p. 11)
+- `"Keep going"` — ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 8, p. 11)
+
+## Repository Layout
 
 ```text
 .
@@ -218,7 +218,7 @@ Actual prompts typed by the human operator (Jarred Sumner) during the 54-hour ca
     └── statistics/                         # Robust mean estimation
 ```
 
-### Problems to Try
+## Problems to Try
 
 Ready-to-use kickoff briefs (each with known frontiers, stepping stones, negative controls, and verification checks):
 
@@ -232,7 +232,7 @@ Ready-to-use kickoff briefs (each with known frontiers, stepping stones, negativ
 - **Operations Research**: [Metric TSP Subtour Gap](problems/operations-research/metric-tsp-subtour-gap.md)
 - **Statistics**: [Gaussian Mean Empirical Sensitivity](problems/statistics/gaussian-mean-empirical-sensitivity.md)
 
-### Sources
+## Sources
 
 1. **Campaign Report**: *How the two-thirds argument was found: two agent runs and their literature* — [PDF](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf)
 2. **Subagent E2 Transcript**: *How the one-half result was found — transcript of Claude sub-agent E2, typeset and annotated* — [PDF](https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf)
