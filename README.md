@@ -8,7 +8,7 @@ Architecture collected from public sources.
 
 1. Open your coding agent in this folder (e.g. `agy`, `claude`, `codex`)
 2. Pick a strong model (as the coordinator)
-3. Type `go` and setup the objective with your agent 
+3. Type `go` and setup the objective with your agent (or pick a starter from `problems/`, e.g. `go — use problems/classic-conjectures/union-closed-sets.md`)
 
 ## Design
 
@@ -194,12 +194,21 @@ Architecture collected from public sources.
 ├── .claude/                                 # Symlinks into .agents/ for Claude Code
 │   ├── agents/{researcher,referee,literature-scout}.md
 │   └── skills/research-kickoff
-└── examples/attention-io/                   # Sample Wave 1 run (proof, verdict, simulator)
+└── problems/                                # Ready-to-use open problem briefs
+    ├── millennium/                          # P vs NP, Navier–Stokes, BSD
+    ├── classic-conjectures/                 # Union-Closed Sets, Hadamard 668, Hadwiger–Nelson
+    ├── combinatorics-and-geometry/          # Ramsey Numbers, Kissing Numbers
+    └── cs-and-ml/                           # 3x3 Matmul Rank, Log-Rank Conjecture
 ```
 
-### Example Run
+### Problems to Try
 
-See [examples/attention-io/](examples/attention-io/README.md) for a Wave 1 run on exact HBM–SRAM I/O constants for fused softmax attention (`CAMPAIGN.md`, `wave1_summary.md`, `wave1_phase_claim_v1.md`, `referee_verdict.md`, and `schedule_check.py`).
+Ready-to-use kickoff briefs (each with known frontiers, stepping stones, negative controls, and verification checks):
+
+- **Millennium Prize Problems**: [P vs NP](problems/millennium/p-vs-np.md) · [Navier–Stokes](problems/millennium/navier-stokes.md) · [Birch and Swinnerton-Dyer](problems/millennium/birch-swinnerton-dyer.md)
+- **Classic Open Conjectures**: [Union-Closed Sets](problems/classic-conjectures/union-closed-sets.md) · [Hadamard (n=668)](problems/classic-conjectures/hadamard-668.md) · [Hadwiger–Nelson](problems/classic-conjectures/hadwiger-nelson.md)
+- **Combinatorics & Geometry**: [Ramsey Numbers](problems/combinatorics-and-geometry/ramsey-numbers.md) · [Kissing Numbers](problems/combinatorics-and-geometry/kissing-numbers.md)
+- **CS & ML**: [3x3 Matmul Rank](problems/cs-and-ml/matmul-rank-3x3.md) · [Log-Rank Conjecture](problems/cs-and-ml/log-rank-conjecture.md)
 
 ### Sources
 
