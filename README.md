@@ -194,17 +194,16 @@ Architecture collected from public sources.
 ├── .claude/                                 # Symlinks into .agents/ for Claude Code
 │   ├── agents/{researcher,referee,literature-scout}.md
 │   └── skills/research-kickoff
-├── problems/                                # Ready-to-use open problem briefs
-│   ├── millennium/                          # P vs NP, BSD
-│   ├── classic-conjectures/                 # Union-Closed Sets, Hadwiger–Nelson
-│   ├── combinatorics-and-geometry/          # Ramsey Numbers, Kissing Numbers
-│   ├── cs-and-ml/                           # 3x3 Matmul Rank, Log-Rank Conjecture
-│   ├── economics/                          # Fair division
-│   ├── dynamical-systems/                  # Three-body orbit stability
-│   ├── information-theory/                 # Zero-error channel capacity
-│   ├── operations-research/                # Metric TSP
-│   └── statistics/                         # Robust mean estimation
-└── benchmarks/                              # Verification briefs for existing results
+└── problems/                                # Ready-to-use open problem briefs
+    ├── millennium/                          # P vs NP, BSD
+    ├── classic-conjectures/                 # Union-Closed Sets, Hadwiger–Nelson
+    ├── combinatorics-and-geometry/          # Ramsey Numbers, Kissing Numbers
+    ├── cs-and-ml/                           # 3x3 Matmul Rank, Log-Rank Conjecture
+    ├── economics/                          # Fair division
+    ├── dynamical-systems/                  # Three-body orbit stability
+    ├── information-theory/                 # Zero-error channel capacity
+    ├── operations-research/                # Metric TSP
+    └── statistics/                         # Robust mean estimation
 ```
 
 ### Problems to Try
@@ -220,8 +219,6 @@ Ready-to-use kickoff briefs (each with known frontiers, stepping stones, negativ
 - **Information Theory**: [Shannon Capacity of the Seven-Cycle](problems/information-theory/shannon-capacity-c7.md)
 - **Operations Research**: [Metric TSP Subtour Gap](problems/operations-research/metric-tsp-subtour-gap.md)
 - **Statistics**: [Gaussian Mean Empirical Sensitivity](problems/statistics/gaussian-mean-empirical-sensitivity.md)
-
-**Verification benchmarks** · [Hadamard order 668](benchmarks/hadamard-668.md) · [Navier–Stokes blowup](benchmarks/navier-stokes.md)
 
 ### Sources
 
