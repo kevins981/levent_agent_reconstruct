@@ -12,18 +12,21 @@ Determine the chromatic number $\chi(\mathbb{R}^2)$ of the unit-distance graph o
 - Upper bound $7$ comes from a hexagonal tiling of diameter $< 1$.
 - Lower bound was stuck at $4$ (Moser spindle, 7 vertices) for over 60 years until Aubrey de Grey (2018) constructed a 1,581-vertex 5-chromatic unit-distance graph (later reduced to ~509 vertices by Heule and Polymath16).
 
-## Stepping Stones
+## First Milestone & Scope
 
-- Construct a 6-chromatic finite unit-distance graph in $\mathbb{R}^2$ (pushes lower bound to $6$).
-- Construct a valid 6-coloring of $\mathbb{R}^2$ (pushes upper bound to $6$).
-- Construct a smaller 5-chromatic unit-distance graph (beating the current vertex-count record) or tighten measurable / fractional chromatic number bounds $\chi_f(\mathbb{R}^2)$.
+- **First milestone**: Build an exact-coordinate algebraic unit-distance graph generator + SAT coloring verifier in Python, reproduce a verified 4-chromatic (Moser spindle) and small 5-chromatic construction, and define a targeted search for either a smaller 5-chromatic graph, a 6-chromatic graph, or a 6-coloring tiling.
+- **Useful partial progress**: Construct a 6-chromatic finite unit-distance graph; construct a valid 6-coloring of $\mathbb{R}^2$; beat the current smallest 5-chromatic vertex count (~509); or tighten measurable / fractional chromatic number bounds $\chi_f(\mathbb{R}^2)$.
+- **Out of scope**: Floating-point near-unit-distance graphs without exact algebraic coordinates.
+- **Pivot / stop**: Pivot if a new algebraic point set or coloring template beats a known record and survives hostile verification; pause once promising templates saturate.
 
-## Negative Controls
+## Positive Checks & Negative Controls
 
-- Test any SAT/coloring pipeline on the **Moser spindle** (must certify $\chi = 4$, not $5$) and on known 4-colorable subgraphs of de Grey's graph.
-- Verify exact algebraic coordinates (not floating-point approximations): a graph with edges at distance $1 \pm 10^{-6}$ is invalid—require exact symbolic verification over a number field (e.g., $\mathbb{Q}(\sqrt{3}, \sqrt{11}, \dots)$).
+- **Positive check**: Pipeline must verify exact unit distances on the 7-vertex Moser spindle ($\chi = 4$) and certify non-3-colorability + valid 4-coloring via SAT.
+- **Negative controls**:
+  - *Moser spindle & known 4-colorable graphs*: solver must certify $\chi = 4$, never $5$.
+  - *Perturbed / near-unit edges* ($1 \pm 10^{-6}$): exact symbolic verifier must reject any edge whose squared distance is not algebraically equal to $1$.
 
 ## Verification
 
-- For lower bounds: exact algebraic coordinates + verified unit distances + independent SAT UNSAT proof (DRAT/LRAT) that the graph is not $k$-colorable.
-- For upper bounds: explicit periodic/geometric coloring + proof that no monochromatic pair has distance $1$.
+- Lower bounds: exact coordinates over an explicit number field (e.g., $\mathbb{Q}(\sqrt{3}, \sqrt{11}, \dots)$), exact symbolic unit-distance check, and independent SAT UNSAT verification.
+- Upper bounds: explicit geometric/periodic coloring + proof that no monochromatic pair has distance $1$.

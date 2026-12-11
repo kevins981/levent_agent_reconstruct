@@ -8,23 +8,26 @@ Determine whether smooth, divergence-free initial data with finite energy on $\m
 
 ## Known Frontier
 
-- **Global regularity** is open; supercritical scaling means the conserved $L^2$ energy and $\dot{H}^1$ enstrophy dissipation do not control the nonlinearity at small scales.
-- **Partial regularity**: Caffarelli–Kohn–Nirenberg bounds the 1D parabolic Hausdorff measure of any singular set to zero; Prodi–Serrin / Escauriaza–Seregin–Šverák ($L^\infty_t L^3_x$) give conditional regularity criteria.
-- **Blowup side**: Tao (2016) proved finite-time blowup for an averaged Navier–Stokes model that preserves the energy identity and harmonic-analysis estimates; Hou–Luo / Chen–Hou established computer-assisted blowup for 3D Euler with boundary.
+- **Global regularity** is open; supercritical scaling means $L^2$ energy and $\dot{H}^1$ enstrophy dissipation do not control the nonlinearity at small scales.
+- **Partial regularity**: Caffarelli–Kohn–Nirenberg bounds the 1D parabolic Hausdorff measure of any singular set to zero; Prodi–Serrin and Escauriaza–Seregin–Šverák ($L^\infty_t L^3_x$) give conditional regularity criteria.
+- **Blowup side**: Tao (2016) proved finite-time blowup for an averaged Navier–Stokes model preserving the energy identity and harmonic-analysis estimates; Chen–Hou established computer-assisted blowup for 3D Euler with boundary.
 
-## Stepping Stones
+## First Milestone & Scope
 
-- Sharpen a conditional regularity criterion (e.g., scaling-invariant or log-improved Prodi–Serrin / Beale–Kato–Majda-type bounds).
-- Prove a barrier showing which energy/harmonic-analysis estimates cannot rule out blowup (extending Tao's averaged-equation obstruction).
-- Construct a self-similar or asymptotically self-similar blowup profile candidate (or prove non-existence of a concrete self-similar ansatz).
+- **First milestone**: Reproduce one sharp conditional regularity criterion (or Tao's averaged-model blowup mechanism) with explicit constants, and identify the exact supercritical gap where standard energy/harmonic-analysis estimates break down.
+- **Useful partial progress**: Sharpen a scaling-invariant or log-improved regularity criterion; prove a new barrier extending Tao's averaged-equation obstruction; or establish existence/non-existence of a concrete self-similar blowup ansatz.
+- **Out of scope**: Unverified heuristic turbulence models or purely numerical blowup claims without rigorous error/stability bounds.
+- **Pivot / stop**: Pivot if a sharper conditional criterion or new obstruction survives hostile review; pause for a human PDE expert once internal review saturates.
 
-## Negative Controls
+## Positive Checks & Negative Controls
 
-- **2D Navier–Stokes**: globally smooth for all smooth data; any blowup mechanism must genuinely use 3D vortex stretching and fail in 2D.
-- **Hyperdissipative Navier–Stokes** with $(-\Delta)^\alpha$ for $\alpha \ge 5/4$: globally smooth; any blowup argument must fail once $\alpha \ge 5/4$.
-- **Tao's averaged Navier–Stokes model**: blows up in finite time while obeying the standard energy inequality; any regularity proof that relies only on the energy identity and Littlewood–Paley bounds must fail on this control.
+- **Positive check**: Verify all functional inequalities and spectral/ODE reductions numerically in Python across scales and known smooth exact solutions (e.g., Taylor–Green / Beltrami flows).
+- **Negative controls**:
+  - *2D Navier–Stokes*: globally smooth for all smooth data; any blowup mechanism must genuinely use 3D vortex stretching and fail in 2D.
+  - *Hyperdissipative Navier–Stokes* with $(-\Delta)^\alpha$, $\alpha \ge 5/4$: globally smooth; any blowup argument must fail once $\alpha \ge 5/4$.
+  - *Tao's averaged model*: blows up while obeying the energy identity and Littlewood–Paley bounds; any regularity proof using only those inputs must fail here.
 
 ## Verification
 
-- Rigorous PDE estimates with explicit constants and function-space norms.
-- Numerical PDE / spectral-method scripts (Python) testing candidate blowup profiles or checking inequality constants across scales.
+- Rigorous PDE estimates with explicit function-space norms and constants audited by blind hostile referees.
+- Reproducible Python scripts checking numerical profiles and inequality constants across aspect ratios and scales.

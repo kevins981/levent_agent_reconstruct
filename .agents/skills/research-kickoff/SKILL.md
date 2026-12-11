@@ -5,7 +5,7 @@ description: Interview the human about operating limits, research scope, and ver
 
 # Interview the human before launching workers
 
-Lead a conversation in two parts. Ask a few consequential questions at a time and use the answers to decide what to ask next. Reflect back what you understood, probe ambiguity, and offer suggested defaults when useful. Carry forward answers the human has already given. Prefer the runtime’s structured / multiple-choice user-input tool (whatever it is named in the current harness) whenever available, falling back to plain chat only if the runtime has no such tool, and wait for a reply before making decisions that depend on it.
+Lead a conversation in two parts. Ask a few consequential questions at a time and use the answers to decide what to ask next. Reflect back what you understood, probe ambiguity, and offer suggested defaults when useful. Carry forward answers the human has already given—if the human points to a problem brief (e.g., under `problems/`), read it first and carry forward its scope, controls, and milestones rather than re-asking what it already answers. Prefer the runtime’s structured / multiple-choice user-input tool (whatever it is named in the current harness) whenever available, falling back to plain chat only if the runtime has no such tool, and wait for a reply before making decisions that depend on it.
 
 ## 1. Agree on how the campaign will run
 

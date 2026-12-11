@@ -8,23 +8,26 @@ Determine the exact bilinear rank $R(\langle 3, 3, 3 \rangle)$ of $3 \times 3$ m
 
 ## Known Frontier
 
-- **Upper bound**: **23** over $\mathbb{R}$ and $\mathbb{Z}$ (Laderman 1976; AlphaTensor also found 23 over $\mathbb{F}_2$ and $\mathbb{Z}$, and 23 remains unbeaten over $\mathbb{R}$).
+- **Upper bound**: **23** over $\mathbb{R}$ and $\mathbb{Z}$ (Laderman 1976; AlphaTensor also reached 23 over $\mathbb{F}_2$ and $\mathbb{Z}$, and 23 remains unbeaten over $\mathbb{R}$).
 - **Lower bound**: **19** over any field (Bläser 2003); **20** over $\mathbb{F}_2$.
 - **Border rank**: $\underline{R}(\langle 3, 3, 3 \rangle) \in [17, 20]$.
-- Related practical frontier: minimizing **additive complexity** (number of additions/subtractions) and **numerical stability** (growth factor) at rank 23, or improving rank for rectangular tensors like $\langle 3, 3, 4 \rangle$ or $\langle 4, 4, 4 \rangle$ over $\mathbb{R}$.
+- Practical side frontier: minimizing **additive complexity** (additions/subtractions) and **numerical stability** (growth factor) at rank 23, or improving rank for rectangular tensors like $\langle 3, 3, 4 \rangle$ or $\langle 4, 4, 4 \rangle$ over $\mathbb{R}$.
 
-## Stepping Stones
+## First Milestone & Scope
 
-- Find a rank $\le 22$ exact decomposition of $\langle 3, 3, 3 \rangle$ over $\mathbb{R}$ or $\mathbb{F}_2$.
-- Push the lower bound on $R(\langle 3, 3, 3 \rangle)$ over $\mathbb{R}$ from $19$ to $20$ (e.g., via substitution method, Koszul flattenings, or Young flattenings).
-- Improve the border rank upper bound below $20$, or improve the additive complexity / numerical stability constant of a rank-23 scheme.
+- **First milestone**: Build an exact algebraic tensor-rank verifier in Python (`sympy` / exact rationals), reproduce Strassen's rank-7 $\langle 2,2,2 \rangle$ and Laderman's rank-23 $\langle 3,3,3 \rangle$ schemes (or reproduce Bläser's rank-19 lower bound), and establish baseline additive count and stability constants.
+- **Useful partial progress**: Find a rank $\le 22$ exact scheme for $\langle 3,3,3 \rangle$ over $\mathbb{R}$ or $\mathbb{F}_2$; push the lower bound over $\mathbb{R}$ from $19$ to $20$; beat border rank $20$; or improve additive complexity / stability at rank 23.
+- **Out of scope**: Approximate schemes with nonzero residual unless explicitly framed as border rank ($\varepsilon \to 0$) with a rigorous limit proof.
+- **Pivot / stop**: Pivot if a new symmetry/flip-graph search or flattening lower bound beats a baseline and passes exact referee verification; pause once search saturates.
 
-## Negative Controls
+## Positive Checks & Negative Controls
 
-- Test any lower-bound proof technique on $\langle 2, 2, 2 \rangle$ (exact rank is $7$, Strassen 1969): any method claiming rank $\ge 8$ for $\langle 2, 2, 2 \rangle$ is broken.
-- Test any numerical/gradient rank-search pipeline on $\langle 2, 2, 2 \rangle$ at rank $6$ (must fail to reach zero residual) and rank $7$ (must succeed).
+- **Positive check**: Verifier must accept Strassen's rank-7 scheme for $\langle 2,2,2 \rangle$ and Laderman's rank-23 scheme for $\langle 3,3,3 \rangle$ with exact zero residual.
+- **Negative controls**:
+  - *Lower-bound sanity*: Any lower-bound proof technique applied to $\langle 2,2,2 \rangle$ must yield $\le 7$ (never $\ge 8$, since Strassen achieves $7$).
+  - *Search sanity*: Numerical/flip-graph search on $\langle 2,2,2 \rangle$ at rank $6$ must fail to reach zero residual.
 
 ## Verification
 
-- Upper bounds: exact algebraic verification in Python (`sympy` or exact rational arithmetic) that $\sum_{r=1}^R u_r \otimes v_r \otimes w_r = T_{\langle 3,3,3 \rangle}$ with zero residual.
+- Upper bounds: exact algebraic verification in Python (`sympy` / exact rationals or $\mathbb{F}_2$) that $\sum_{r=1}^R u_r \otimes v_r \otimes w_r = T_{\langle 3,3,3 \rangle}$ with zero residual, independently re-run by a referee.
 - Lower bounds: self-contained linear-algebraic / algebraic-geometry proof with every flattening or substitution step checked on small tensors.

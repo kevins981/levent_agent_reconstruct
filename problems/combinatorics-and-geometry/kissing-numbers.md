@@ -17,17 +17,21 @@ Determine or tighten the kissing number $\tau_d$: the maximum number of non-over
   - $d = 10$: **$\tau_{10} \in [510, 554]$**
 - Upper bounds come from Delsarte linear programming and Bachoc–Vallentin / Mittelmann–Vallentin 3-point semidefinite programming (SDP) bounds.
 
-## Stepping Stones
+## First Milestone & Scope
 
-- **Lower bound**: Construct a spherical code in $S^{d-1}$ with minimum angle $\ge 60^\circ$ ($\max_{i \neq j} \langle x_i, x_j \rangle \le 1/2$) beating the current record (e.g., $N \ge 41$ in $d=5$ or $N \ge 307$ in $d=9$).
-- **Upper bound**: Tighten an SDP / Gegenbauer-polynomial certificate in $d \in \{5, 6, 7, 9, 10\}$ to shave even 1 off the current upper bound.
+- **First milestone**: Pick one target dimension (e.g., $d = 5$ or $d = 9$), reproduce the Delsarte LP upper bound and the known lattice/record lower bound in Python with exact/interval verification, and measure the exact slack.
+- **Useful partial progress**: Construct a rigorously verified spherical code beating the current lower bound (e.g., $N \ge 41$ in $d = 5$ or $N \ge 307$ in $d = 9$); or tighten an SDP/polynomial upper-bound certificate by at least $1$ in $d \in \{5, 6, 7, 9, 10\}$.
+- **Out of scope**: Uncertified floating-point packings with $\max_{i \neq j} \langle x_i, x_j \rangle = 0.5 + 10^{-7}$ or unverified numerical SDP outputs.
+- **Pivot / stop**: Pivot if a new symmetry ansatz or higher-point SDP bound improves a frontier and survives hostile ball-arithmetic verification; pause when search/SDP size saturates.
 
-## Negative Controls
+## Positive Checks & Negative Controls
 
-- Test any SDP upper-bound code on known exact dimensions $d = 3$ ($\tau_3 = 12$), $d = 4$ ($\tau_4 = 24$), and $d = 8$ ($\tau_8 = 240$): the upper bound must never dip below the known exact value.
-- For lower-bound packings, reject floating-point near-misses: require exact algebraic coordinates or rigorously verified interval arithmetic proving $\langle x_i, x_j \rangle \le 1/2$ strictly.
+- **Positive check**: Reproduce known optimal packings and matching Delsarte/SDP bounds in $d = 3$ ($\tau_3 = 12$), $d = 4$ ($\tau_4 = 24$, $D_4$ roots), and $d = 8$ ($\tau_8 = 240$, $E_8$ roots).
+- **Negative controls**:
+  - *Upper-bound validity*: Any LP/SDP relaxation returning $< 12$ ($d=3$), $< 24$ ($d=4$), or $< 240$ ($d=8$) is buggy.
+  - *Tolerance check*: Verifier must reject any packing where $\langle x_i, x_j \rangle > 1/2$ even by $10^{-12}$.
 
 ## Verification
 
-- Lower bounds: exact/interval-verified pairwise inner-product check in Python (`max_dot <= 0.5`, `||x_i|| == 1`).
-- Upper bounds: explicit polynomial/SDP dual certificate verified in exact or ball arithmetic (`mpmath` / `flint`).
+- Lower bounds: exact algebraic coordinates or rigorous ball-arithmetic (`mpmath`) check proving $\|x_i\| = 1$ and $\max_{i \neq j} \langle x_i, x_j \rangle \le 1/2$, independently re-run by a referee.
+- Upper bounds: explicit polynomial/SDP dual certificate verified in exact rational or ball arithmetic.
