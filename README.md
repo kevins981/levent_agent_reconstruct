@@ -194,21 +194,24 @@ Architecture collected from public sources.
 ├── .claude/                                 # Symlinks into .agents/ for Claude Code
 │   ├── agents/{researcher,referee,literature-scout}.md
 │   └── skills/research-kickoff
-└── problems/                                # Ready-to-use open problem briefs
-    ├── millennium/                          # P vs NP, Navier–Stokes, BSD
-    ├── classic-conjectures/                 # Union-Closed Sets, Hadamard 668, Hadwiger–Nelson
-    ├── combinatorics-and-geometry/          # Ramsey Numbers, Kissing Numbers
-    └── cs-and-ml/                           # 3x3 Matmul Rank, Log-Rank Conjecture
+├── problems/                                # Ready-to-use open problem briefs
+│   ├── millennium/                          # P vs NP, BSD
+│   ├── classic-conjectures/                 # Union-Closed Sets, Hadwiger–Nelson
+│   ├── combinatorics-and-geometry/          # Ramsey Numbers, Kissing Numbers
+│   └── cs-and-ml/                           # 3x3 Matmul Rank, Log-Rank Conjecture
+└── benchmarks/                              # Verification briefs for existing results
 ```
 
 ### Problems to Try
 
 Ready-to-use kickoff briefs (each with known frontiers, stepping stones, negative controls, and verification checks):
 
-- **Millennium Prize Problems**: [P vs NP](problems/millennium/p-vs-np.md) · [Navier–Stokes](problems/millennium/navier-stokes.md) · [Birch and Swinnerton-Dyer](problems/millennium/birch-swinnerton-dyer.md)
-- **Classic Open Conjectures**: [Union-Closed Sets](problems/classic-conjectures/union-closed-sets.md) · [Hadamard (n=668)](problems/classic-conjectures/hadamard-668.md) · [Hadwiger–Nelson](problems/classic-conjectures/hadwiger-nelson.md)
+- **Millennium Prize Problems**: [P vs NP](problems/millennium/p-vs-np.md) · [Birch and Swinnerton-Dyer](problems/millennium/birch-swinnerton-dyer.md)
+- **Classic Open Conjectures**: [Union-Closed Sets](problems/classic-conjectures/union-closed-sets.md) · [Hadwiger–Nelson](problems/classic-conjectures/hadwiger-nelson.md)
 - **Combinatorics & Geometry**: [Ramsey Numbers](problems/combinatorics-and-geometry/ramsey-numbers.md) · [Kissing Numbers](problems/combinatorics-and-geometry/kissing-numbers.md)
 - **CS & ML**: [3x3 Matmul Rank](problems/cs-and-ml/matmul-rank-3x3.md) · [Log-Rank Conjecture](problems/cs-and-ml/log-rank-conjecture.md)
+
+**Verification benchmarks** · [Hadamard order 668](benchmarks/hadamard-668.md) · [Navier–Stokes blowup](benchmarks/navier-stokes.md)
 
 ### Sources
 

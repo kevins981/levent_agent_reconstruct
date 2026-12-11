@@ -1,6 +1,6 @@
 # Birch and Swinnerton-Dyer Conjecture
 
-**Category:** Millennium Prize Problem ($1,000,000)
+**Category:** Millennium Prize Problem (US$1,000,000 prize)
 
 ## Problem
 
@@ -8,9 +8,8 @@ For an elliptic curve $E/\mathbb{Q}$, prove that the algebraic rank of its Morde
 
 ## Known Frontier
 
-- Known for analytic rank $0$ and $1$ (Gross–Zagier, Kolyvagin, Wiles–Taylor et al.).
-- Completely open for analytic rank $\ge 2$: no general mechanism proves $\operatorname{rank}_{\mathrm{alg}}(E) \ge 2$ from $\operatorname{ord}_{s=1} L(E, s) \ge 2$.
-- Average rank of all elliptic curves over $\mathbb{Q}$ is bounded above by $0.885$ (Bhargava–Shankar); positive proportions have rank $0$ and rank $1$.
+- Gross–Zagier and Kolyvagin, together with modularity, give rank equality and finiteness of the Tate–Shafarevich group when analytic rank is $0$ or $1$. The full leading-coefficient formula is a separate assertion. Rank equality remains open in general in analytic rank $\ge 2$. [Clay problem statement](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/)
+- Bhargava and Shankar showed that the average algebraic rank is below $0.885$ when curves over $\mathbb{Q}$ are ordered by height. Positive proportions have rank $0$ and rank $1$. [Average rank theorem](https://arxiv.org/abs/1312.7859)
 
 ## First Milestone & Scope
 
@@ -21,10 +20,9 @@ For an elliptic curve $E/\mathbb{Q}$, prove that the algebraic rank of its Morde
 
 ## Positive Checks & Negative Controls
 
-- **Positive check**: Verify any rank-bounding formula numerically in Python against known elliptic curves of rank $0, 1, 2, 3$ (e.g., standard Cremona/LMFDB conductors).
+- **Positive check**: Check the implementation on LMFDB curves with independently certified algebraic ranks $0, 1, 2, 3$. State whether each bound is on analytic or algebraic rank.
 - **Negative controls**:
-  - *Rank 0 and 1 curves*: must agree with Gross–Zagier / Kolyvagin values without over-certifying rank.
-  - *Fake $L$-functions / Dirichlet series* with functional equation and root number $\pm 1$ but no modularity/Euler-product integrality: any purely analytic argument claiming algebraic rank consequences must fail here.
+  - *Root-number controls*: use certified curves with equal root number and different ranks to catch arguments that infer exact rank from parity alone.
   - *Curves with nontrivial $\text{Ш}$*: check that Selmer-rank arguments distinguish true Mordell–Weil rank from $\text{Ш}[p]$.
 
 ## Verification
