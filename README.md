@@ -198,7 +198,12 @@ Architecture collected from public sources.
 │   ├── millennium/                          # P vs NP, BSD
 │   ├── classic-conjectures/                 # Union-Closed Sets, Hadwiger–Nelson
 │   ├── combinatorics-and-geometry/          # Ramsey Numbers, Kissing Numbers
-│   └── cs-and-ml/                           # 3x3 Matmul Rank, Log-Rank Conjecture
+│   ├── cs-and-ml/                           # 3x3 Matmul Rank, Log-Rank Conjecture
+│   ├── economics/                          # Fair division
+│   ├── dynamical-systems/                  # Three-body orbit stability
+│   ├── information-theory/                 # Zero-error channel capacity
+│   ├── operations-research/                # Metric TSP
+│   └── statistics/                         # Robust mean estimation
 └── benchmarks/                              # Verification briefs for existing results
 ```
 
@@ -210,6 +215,11 @@ Ready-to-use kickoff briefs (each with known frontiers, stepping stones, negativ
 - **Classic Open Conjectures**: [Union-Closed Sets](problems/classic-conjectures/union-closed-sets.md) · [Hadwiger–Nelson](problems/classic-conjectures/hadwiger-nelson.md)
 - **Combinatorics & Geometry**: [Ramsey Numbers](problems/combinatorics-and-geometry/ramsey-numbers.md) · [Kissing Numbers](problems/combinatorics-and-geometry/kissing-numbers.md)
 - **CS & ML**: [3x3 Matmul Rank](problems/cs-and-ml/matmul-rank-3x3.md) · [Log-Rank Conjecture](problems/cs-and-ml/log-rank-conjecture.md)
+- **Economics**: [Four-Agent Fair Division](problems/economics/four-agent-efx.md)
+- **Dynamical Systems**: [Three-Body Orbit Stability](problems/dynamical-systems/three-body-orbit-stability.md)
+- **Information Theory**: [Shannon Capacity of the Seven-Cycle](problems/information-theory/shannon-capacity-c7.md)
+- **Operations Research**: [Metric TSP Subtour Gap](problems/operations-research/metric-tsp-subtour-gap.md)
+- **Statistics**: [Gaussian Mean Empirical Sensitivity](problems/statistics/gaussian-mean-empirical-sensitivity.md)
 
 **Verification benchmarks** · [Hadamard order 668](benchmarks/hadamard-668.md) · [Navier–Stokes blowup](benchmarks/navier-stokes.md)
 
