@@ -1,10 +1,23 @@
 ---
 name: research-kickoff
-description: Scope a new research campaign before launching its first wave of workers.
+description: Interview the human about operating limits, research scope, and verification before launching a new campaign.
 ---
 
-# Scope the campaign
+# Interview the human before launching workers
 
-1. From the human’s request, identify the research question, starting materials, and what would count as meaningful progress. Ask about gaps that would change the first wave.
-2. Agree on scope, any time or resource limits, and what would end the campaign or call for expert judgment.
-3. Record those decisions in `CAMPAIGN.md`. Propose a first wave with distinct questions and what each attempt could establish or rule out. Use the human’s direction to start the wave.
+Lead a conversation in two parts. Ask a few consequential questions at a time and use the answers to decide what to ask next. Reflect back what you understood, probe ambiguity, and offer suggested defaults when useful. Carry forward answers the human has already given. Use the runtime’s question tool or simply ask in chat, and wait for a reply before making decisions that depend on it.
+
+## 1. Agree on how the campaign will run
+
+- Confirm the maximum number of parallel subagents. It covers all workers across the campaign, including referees and literature scouts, and excludes the coordinator. Explain that workers will queue if the limit is reached.
+- Ask whether to inherit the runtime defaults, use a specified worker model and reasoning effort, or let you choose by assignment within agreed bounds. Ask about role-specific settings if they matter. Check what the runtime can actually set and distinguish hard requirements from preferences. Agree on a fallback before launching if a requirement cannot be met.
+- Ask about time, cost, or total-launch limits when relevant. Clarify allowed tools, external search and source access, and any restrictions on sharing research materials with workers. Confirm any changes to the default pause after each wave.
+
+## 2. Understand the research and how to judge it
+
+- Ask what decision or question the research should resolve and what the final deliverable should be. Pin down the strongest desired outcome, useful partial progress, and what lies outside scope.
+- Ask what is already known and which sources, data, code, or prior attempts to start from. Identify assumptions, constraints, and which apparent dead ends the human would revisit if the evidence changed.
+- Ask how a good result would be verified. Establish the baseline and relevant acceptance criteria, the evidence or proof needed, and concrete positive checks and ways the result could fail. Where no evaluation exists, propose one and ask the human to confirm or refine it. Clarify what warrants independent review or expert judgment.
+- Ask where to start if the scope is broad. Agree on a first milestone, what would justify a pivot, and when an unresolved or negative result should end the campaign.
+
+Write the agreed settings, research question, starting materials, evidence standard, and stopping conditions in `CAMPAIGN.md`. Summarize them back to the human and propose a first wave of distinct assignments, with what each could establish or rule out. Confirm remaining assumptions and wait for the human’s go-ahead before launching.
