@@ -1,0 +1,9 @@
+# Campaign state and run artifacts
+CAMPAIGN.md
+CAMPAIGN_CONFIG.md
+runs/
+coordinator/
+
+# Python artifacts
+__pycache__/
+*.pyc

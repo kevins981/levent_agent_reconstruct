@@ -5,13 +5,13 @@ description: Interview the human about operating limits, research scope, and ver
 
 # Interview the human before launching workers
 
-Lead a conversation in two parts. Ask a few consequential questions at a time and use the answers to decide what to ask next. Reflect back what you understood, probe ambiguity, and offer suggested defaults when useful. Carry forward answers the human has already given. Use the runtime’s question tool or simply ask in chat, and wait for a reply before making decisions that depend on it.
+Lead a conversation in two parts. Ask a few consequential questions at a time and use the answers to decide what to ask next. Reflect back what you understood, probe ambiguity, and offer suggested defaults when useful. Carry forward answers the human has already given. Prefer the runtime’s structured / multiple-choice user-input tool (whatever it is named in the current harness) whenever available, falling back to plain chat only if the runtime has no such tool, and wait for a reply before making decisions that depend on it.
 
 ## 1. Agree on how the campaign will run
 
 - Confirm the maximum number of parallel subagents. It covers all workers across the campaign, including referees and literature scouts, and excludes the coordinator. Explain that workers will queue if the limit is reached.
 - Ask whether to inherit the runtime defaults, use a specified worker model and reasoning effort, or let you choose by assignment within agreed bounds. Ask about role-specific settings if they matter. Check what the runtime can actually set and distinguish hard requirements from preferences. Agree on a fallback before launching if a requirement cannot be met.
-- Ask about time, cost, or total-launch limits when relevant. Clarify allowed tools, external search and source access, and any restrictions on sharing research materials with workers. Confirm any changes to the default pause after each wave.
+- Ask about time, cost, or total-launch limits when relevant. Clarify allowed tools, external search and source access, and any restrictions on sharing research materials with workers. Confirm the check-in cadence (default: continue across waves until a milestone, major pivot, or review saturation; optionally pause after every wave).
 
 ## 2. Understand the research and how to judge it
 
