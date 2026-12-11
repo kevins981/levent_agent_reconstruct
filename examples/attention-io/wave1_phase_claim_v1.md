@@ -1,0 +1,13 @@
+# Read lower bounds, version 1
+
+Use the fixed DAG and memory model in `CAMPAIGN.md`. A score-private vertex is any product or partial sum in a single score's dot product, including the completed score. Let `A` count reads of Q, K, or score-private vertices. Compulsory V reads and output stores give `R ≥ A+sp` and `W ≥ np`.
+
+For a positive integer `L`, cut the event trace immediately before the next eligible read after every group of `L` eligible reads. Include events following the last read. There are `ceil(A/L)` phases because `A ≥ d(n+s) > 0`. Each phase has at most `S=M+L` arrival slots, from initial SRAM residency and eligible reads.
+
+Count each score in the phase of its first computation. Recursively follow the actual operand instances of its score-private operations back through the phase. Stop each private branch at a private value resident at the start or loaded during the phase. Stop at an original input when encountered. For a score with any private stop, charge one private arrival. Distinct charged scores cannot use the same arrival, since each private vertex belongs to one pair. If `b` scores are charged, uncharged scores need the full `d` Q inputs and `d` K inputs for each pair among the other arrival slots. If the uncharged pairs use `x` query rows and `y` key rows, `d(x+y) ≤ S-b`, so their count is at most `xy ≤ (S-b)^2/(4d²)`. The bound `b + (S-b)^2/(4d²)` is convex in `b` on `[0,S]` and maximized at an endpoint. Thus at most `B_score = floor(max(S,S²/(4d²)))` scores complete for the first time per phase and `A ≥ L(ceil(ns/B_score)-1)+1`. The fixed output DAG requires every score. Recomputation and overwrite leave the argument valid.
+
+Separately, count each required Q–K product in the phase of its first computation. If `q_k` and `k_k` are the numbers of distinct available Q and K input scalars for coordinate `k`, the number of products is at most `sum_k q_k k_k ≤ (sum_k q_k)(sum_k k_k) ≤ S²/4`. Set `B_prod=floor(S²/4)`. Then `A ≥ L(ceil(nsd/B_prod)-1)+1` for `B_prod ≥ 1`. Load of a precomputed product does not bypass its first computation.
+
+The read bound adds `sp` to the maximum of the two phase bounds and `d(n+s)`. The choices of `L` may differ. For `n=s=1024,d=p=1,M=L=16` the product bound gives `R ≥ 66,545` and `W ≥ 1,024`. For `n=256,s=512,d=p=16`, choose `L=1,024-M`. At `M=128` and `256`, respectively, the score bound gives `R ≥ 121,985` and `105,729`, with `W ≥ 4,096` in both cases. Compulsory reads alone are `20,480`.
+
+Negative control. At `d=2`, compute the two products in different phases and carry or reload the first product. The completion phase may lack the original inputs of the first product. The argument charges one private arrival for such a pair.
