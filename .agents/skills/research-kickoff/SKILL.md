@@ -20,4 +20,9 @@ Lead a conversation in two parts. Ask a few consequential questions at a time an
 - Ask how a good result would be verified. Establish the baseline and relevant acceptance criteria, the evidence or proof needed, and concrete positive checks and ways the result could fail. Where no evaluation exists, propose one and ask the human to confirm or refine it. Clarify what warrants independent review or expert judgment.
 - Ask where to start if the scope is broad. Agree on a first milestone, what would justify a pivot, and when an unresolved or negative result should end the campaign.
 
-Write the agreed settings, research question, starting materials, evidence standard, and stopping conditions in `CAMPAIGN.md`. Summarize them back to the human and propose a first wave of distinct assignments, with what each could establish or rule out. Confirm remaining assumptions and wait for the human’s go-ahead before launching.
+## Save the campaign files
+
+- Write `CAMPAIGN_CONFIG.md` at the workspace root with the agreed operating settings. Lead with the parallel worker cap, then record the model and reasoning-effort policy, resource limits, tool and access rules, check-in cadence, and any agreed runtime fallbacks.
+- Write `CAMPAIGN.md` alongside it with the objective, scope, starting materials, evidence and acceptance criteria, first milestone, and research stopping conditions. Keep it as the static problem definition, updating it only when the human changes the scope or goals.
+
+Summarize both files back to the human and propose a first wave of distinct assignments, with what each could establish or rule out. Confirm remaining assumptions and wait for the human’s go-ahead before launching.
