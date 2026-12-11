@@ -11,14 +11,14 @@ Lead a conversation in two parts. Ask a few consequential questions at a time an
 
 - Confirm the maximum number of parallel subagents. It covers all workers across the campaign, including referees and literature scouts, and excludes the coordinator. Explain that workers will queue if the limit is reached.
 - Ask whether to inherit the runtime defaults, use a specified worker model and reasoning effort, or let you choose by assignment within agreed bounds. Ask about role-specific settings if they matter. Check what the runtime can actually set and distinguish hard requirements from preferences. Agree on a fallback before launching if a requirement cannot be met.
-- Ask about time, cost, or total-launch limits when relevant. Clarify allowed tools, external search and source access, and any restrictions on sharing research materials with workers. Confirm the check-in cadence (default: continue across waves until a milestone, major pivot, or review saturation; optionally pause after every wave).
+- Ask about wave, launch, time, or cost limits when relevant. Clarify allowed tools, external search and source access, and any restrictions on sharing research materials with workers. Confirm the check-in cadence (default: keep iterating continuously across waves—do not pause after Wave 1 or baseline reproduction—stopping only for a verified advance, review saturation, a major pivot, exhausted directions, or an agreed budget limit; optionally pause after every wave).
 
 ## 2. Understand the research and how to judge it
 
 - Ask what decision or question the research should resolve and what the final deliverable should be. Pin down the strongest desired outcome, useful partial progress, and what lies outside scope.
 - Ask what is already known and which sources, data, code, or prior attempts to start from. Identify assumptions, constraints, and which apparent dead ends the human would revisit if the evidence changed.
 - Ask how a good result would be verified. Establish the baseline and relevant acceptance criteria, the evidence or proof needed, and concrete positive checks and ways the result could fail. Where no evaluation exists, propose one and ask the human to confirm or refine it. Clarify what warrants independent review or expert judgment.
-- Ask where to start if the scope is broad. Agree on a first milestone, what would justify a pivot, and when an unresolved or negative result should end the campaign.
+- Ask where to start if the scope is broad. Agree on an initial checkpoint (internal—do not stop there), what would justify a pivot, and when an unresolved or negative result should end the campaign.
 
 ## Save the campaign files
 
