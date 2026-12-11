@@ -8,7 +8,7 @@ Architecture collected from public sources.
 
 1. Open your coding agent in this folder (e.g. `agy`, `claude`, `codex`)
 2. Pick a strong model (as the coordinator)
-3. Type `go` and setup the objective with your agent (or pick a starter from `problems/`, e.g. `go — use problems/classic-conjectures/union-closed-sets.md`)
+3. Type `go` and setup the objective with your agent (or pick a starter from `problems/`, e.g. `go — use problems/millennium/p-vs-np.md`)
 
 ## Design
 
