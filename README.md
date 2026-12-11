@@ -10,6 +10,18 @@ Architecture collected from public sources.
 2. Pick a strong model (as the coordinator)
 3. Type `go` and setup the objective with your agent (or pick a starter from `problems/`, e.g. `go — use problems/millennium/p-vs-np.md`)
 
+## Human Prompt Ideas (from public Anthropic reports)
+
+Actual prompts typed by the human operator (Jarred Sumner) during the 54-hour campaign:
+
+- `"take a big leap of faith in your capabilities"` — opening nudge after reading a ledger of 106 failed ideas ([Paper](https://arxiv.org/pdf/2608.13637), Appendix B.1, p. 17)
+- `"you need to believe in yourself"` — after the coordinator pushed back that confidence doesn't make a proof true ([Paper](https://arxiv.org/pdf/2608.13637), Appendix B.1, p. 17)
+- `"explore new frontiers"` — triggered the first wave of 13 parallel attacks ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 4, p. 8)
+- `"what are the steps it would take"` → `"Let's do all rungs now."` — launched a 6-rung ladder in parallel, including the moonshot that later seeded E2 ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Fig. 1, p. 7; Sec. 5, p. 9)
+- `"c and then let's come up with more ideas and directions"` — directly triggered the wave containing subagent E2 and the 1/2 theorem ([E2 Transcript](https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf), C1, p. 4)
+- `"Push it to 2/3."` — after the 1/2 result survived hostile refereeing ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 8, p. 11)
+- `"Keep going"` — added three more fronts to compound what was working ([Campaign Report](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), Sec. 8, p. 11)
+
 ## Design
 
 ![Research Campaign Agent System](assets/architecture.png)
